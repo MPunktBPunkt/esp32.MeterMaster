@@ -2,9 +2,11 @@
 
 ![Version](https://img.shields.io/badge/version-0.5.0-blue)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Donate](https://img.shields.io/badge/Donate-PayPal-00457C.svg?logo=paypal)](https://www.paypal.com/donate/?business=martin%40bchmnn.de&currency_code=EUR)
 
 > **OLED-Display-Node für MeterMaster** — Zählerwerte aus ioBroker auf einem 64×48-Display. Steuerbar über Web-UI, [iobroker.metermaster](https://github.com/MPunktBPunkt/iobroker.metermaster) und optional sichtbar im [ESP-Hub](https://github.com/MPunktBPunkt/iobroker.esp-hub).
+
+
+`MPunktBPunkt ESP32 · HUB NODE`
 
 ---
 
@@ -134,10 +136,26 @@ States: `esp-hub.0.devices.<MAC>.*` mit IO-Werten `value`, `carousel`, `adapter`
 
 ---
 
-## Lizenz
+
+## Technical Evidence
+
+Investigation, validation and evidence:
+[MPunktBPunkt/technology-audit — esp32-metermaster](https://github.com/MPunktBPunkt/technology-audit/tree/main/projects/esp32-metermaster).
+
+The audit holds facts, lab evidence, limits, procedures and open questions.
+
+## Releases
+
+Version history: [GitHub Releases](https://github.com/MPunktBPunkt/esp32.MeterMaster/releases).
+
+Current version: **0.5.0**
+
+## License & Support
 
 MIT © MPunktBPunkt — siehe [LICENSE](LICENSE)
 
 Companion für [MeterMaster App](https://github.com/MPunktBPunkt/MeterMaster) und [iobroker.metermaster](https://github.com/MPunktBPunkt/iobroker.metermaster).
+
+If this project is useful, you can support development:
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-00457C.svg?logo=paypal)](https://www.paypal.com/donate/?business=martin%40bchmnn.de&currency_code=EUR)
